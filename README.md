@@ -53,6 +53,8 @@ separates a file that could not be written from one that could not be downloaded
 - **Manual**: Command palette > `Vault Changelog: Update changelog`
 - **Automatic**: Enable in settings; the changelog updates shortly after a note is created, modified, renamed, or deleted.
 
+The changelog lists only notes that exist; a deleted note drops off the list.
+
 Rename or move the changelog note and the setting follows it. Rename it to something other than a
 markdown file and the plugin says so, leaves that file alone, and keeps writing to the configured
 path.
